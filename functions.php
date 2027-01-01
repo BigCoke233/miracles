@@ -36,7 +36,6 @@ function themeInit($archive) {
     //将设置储存到全局变量以便使用
     $GLOBALS['miraclesOptions_randomBanner'] = Helper::options()->randomBanner;
     $GLOBALS['miraclesOptions_CDN'] = Helper::options()->CDN;
-    $GLOBALS['miraclesOptions_loading_image'] = Helper::options()->loading_image;
 
     // 适配 Typecho v1.3.0 的补丁
     if ($archive->is('single') && !$archive->is('index') && !$archive->hidden) {

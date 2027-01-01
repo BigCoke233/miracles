@@ -99,10 +99,7 @@ if ($_GET['dbg'] == 'rawlist') {
                                             href="<?php echo 'https:////www.bilibili.com/bangumi/play/ss' . $bangumi['season_id'] . '/'; ?>"
                                             target="_blank" class="no-line bangumi-link">
                                         <div class="bangumi-banner">
-                                            <?php $db = Typecho_Db::get();
-                                            $load_image = $db->fetchAll($db->select('value')->from('table.options')->where('name = %s', "theme:Miracles")->limit(1));
-                                            $load_image = explode("\";", explode("\"", explode("\"loading_image\";", $load_image[0]["value"], 2)[1], 2)[1], 2)[0]; ?>
-                                            <img loading="lazy" src="<?php echo $bangumi_cover; else: echo $bangumi_cover; endif; ?>" referrerpolicy="no-referrer">
+                                            <img loading="lazy" src="<?php echo $bangumi_cover; ?>" referrerpolicy="no-referrer">
                                             <div class="bangumi-des">
                                                 <p><?php echo isset($bangumi['evaluate']) && $bangumi['evaluate'] != '' ? $bangumi['evaluate'] : '暂无简介'; ?></p>
                                             </div>

@@ -183,17 +183,6 @@ function themeConfig($form) {
 	$randomBanner = new Typecho_Widget_Helper_Form_Element_Textarea('randomBanner', NULL, NULL, _t('随机文章缩略图'), _t('文章没有独立设置头图时调用，写入图片链接，用半角逗号分割'));
     $form->addInput($randomBanner);
     
-    //LoadingImage
-    $LoadingOptions = [
-        'block' => "交错方块",
-        'octopus' => "旋转章鱼",
-        'bilibili' => "哔哩哔哩",
-        'shojo' => "少女祈祷",
-		'custom' => "自定义"
-    ];
-    $LoadingImage = new Typecho_Widget_Helper_Form_Element_Radio('loading_image', $LoadingOptions, 'block', _t('图片懒加载动画'),_t("选择懒加载动画的图片，若选择自定义，则需要在 images/loading 目录下添加名为 custom.gif 的文件"));
-    $form->addInput($LoadingImage);
-
     //SiteBuildTime
     $buildTime = new Typecho_Widget_Helper_Form_Element_Text('build_time', NULL, NULL, _t('在页脚输出建站至今时间'), _t('填写格式如 2020-01-01 的时间，将输出在站点信息之前，不想开启请留空。'));
     $form->addInput($buildTime);
